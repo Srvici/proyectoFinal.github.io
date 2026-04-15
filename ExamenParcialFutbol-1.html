@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dibujitos Idat Futboleros - Inicio</title>
+    <style>
+        body { font-family: Arial, sans-serif; background-color: #f0f4f1; margin: 0; padding: 0; color: #333; }
+        header { background-color: #2e7d32; color: white; text-align: center; padding: 20px; }
+        nav { background-color: #333; padding: 12px; text-align: center; }
+        nav a { color: white; margin: 0 15px; text-decoration: none; font-weight: bold; }
+        nav a:hover { color: #81c784; }
+        main { width: 85%; margin: 20px auto; background: white; padding: 25px; border: 1px solid #ddd; }
+        section { padding: 30px 0; border-bottom: 2px solid #eee; }
+        h2 { color: #2e7d32; border-bottom: 2px solid #2e7d32; display: inline-block; }
+        table { width: 100%; border-collapse: collapse; margin-top: 15px; }
+        th, td { border: 1px solid #333; padding: 10px; text-align: center; }
+        th { background-color: #c8e6c9; }
+        .media-box { text-align: center; margin-top: 20px; }
+        img, video { border: 4px solid #2e7d32; max-width: 100%; height: auto; }
+        footer { text-align: center; padding: 20px; background-color: #333; color: white; }
+        /* Estilos para el formulario del final */
+        fieldset { border: 2px solid #2e7d32; padding: 15px; margin-top: 15px; }
+        legend { font-weight: bold; color: #2e7d32; }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>ALQUILER DE CANCHAS: "Dibujitos Idat Futboleros"</h1>
+        <p>Tu pasión por el fútbol empieza aquí</p>
+    </header>
+
+    <nav>
+        <a href="index.html">Inicio</a>
+        <a href="nosotros.html">Sobre Nosotros</a>
+        <a href="#precios">Precios</a>
+        <a href="#registro">Registro Socios</a>
+    </nav>
+
+    <main>
+        <section id="inicio">
+            <h2>Bienvenido a nuestra Sede</h2>
+            <p>En Dibujitos Idat Futboleros nos preocupamos por la calidad de tu juego. Contamos con:</p>
+            <ul>
+                <li>Césped sintético FIFA Quality.</li>
+                <li>Estacionamiento vigilado las 24 horas.</li>
+                <li>Vestuarios modernos con agua caliente.</li>
+            </ul>
+            <div class="media-box">
+                <img src="cancha.jpg" alt="Cancha Principal" width="600">
+                <p><strong>Nuestra cancha estelar lista para alquilar</strong></p>
+            </div>
+        </section>
+
+        <section id="precios">
+            <h2>Cuadro de Tarifas 2026</h2>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Categoría</th>
+                        <th>Turno</th>
+                        <th>Costo (S/)</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td rowspan="2">Fútbol 7</td>
+                        <td>Mañana / Tarde</td>
+                        <td>S/ 75.00</td>
+                    </tr>
+                    <tr>
+                        <td>Noche (Luz LED)</td>
+                        <td>S/ 110.00</td>
+                    </tr>
+                </tbody>
+                <tfoot>
+                    <tr>
+                        <td colspan="2">Socio Premium</td>
+                        <td>10% Descuento</td>
+                    </tr>
+                </tfoot>
+            </table>
+        </section>
+
+        <section id="multimedia">
+            <h2>Video y Ambiente</h2>
+            <div class="media-box">
+                <video width="600" controls poster="cancha.jpg">
+                    <source src="video_cancha.mp4" type="video/mp4">
+                </video>
+                <br><br>
+                <h4>Escucha el ambiente de nuestra tribuna:</h4>
+                <audio controls>
+                    <source src="audio.mp3" type="audio/mp3">
+                </audio>
+            </div>
+        </section>
+
+        <section id="registro">
+            <h2>Formulario de Registro de Socio (Final)</h2>
+            <p>Completa tus datos para obtener beneficios exclusivos:</p>
+            
+            <form action="#" method="post">
+                <fieldset>
+                    <legend>Datos Personales</legend>
+                    <label>Nombre Completo:</label><br>
+                    <input type="text" name="nom" placeholder="Ej: Víctor Escobar" required><br><br>
+
+                    <label>Correo Electrónico:</label><br>
+                    <input type="email" name="correo" required><br><br>
+
+                    <label>Teléfono:</label><br>
+                    <input type="tel" name="tel" placeholder="999888777"><br><br>
+
+                    <label>Género:</label><br>
+                    <input type="radio" name="genero" value="m"> Masculino
+                    <input type="radio" name="genero" value="f"> Femenino<br><br>
+                </fieldset>
+
+                <fieldset>
+                    <legend>Preferencias de Juego</legend>
+                    <label>Servicios adicionales:</label><br>
+                    <input type="checkbox" name="serv" value="pelo"> Chalecos
+                    <input type="checkbox" name="serv" value="arbi"> Árbitro
+                    <input type="checkbox" name="serv" value="agua"> Agua Mineral<br><br>
+
+                    <label>Comentarios adicionales:</label><br>
+                    <textarea name="comen" rows="4" cols="50" placeholder="¿Algún requerimiento especial?"></textarea>
+                </fieldset>
+
+                <br>
+                <input type="submit" value="Registrarme ahora">
+                <input type="reset" value="Borrar todo">
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 | Examen Final - Víctor Escobar - Idat</p>
+    </footer>
+
+</body>
+</html>
